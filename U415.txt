@@ -1,0 +1,49 @@
+05371800265
+
+Heizung is complete kapput zeit gestern Abend 
+Name : Omar Gaddour
+Nummer: +4915116534288
+Adresse: Hoitlinger Strasse 24 Jembke 
+Ich hätte gerne einen termin vereibanen morgen um 10 Uhr 
+Ja korrect
+                             
+
+✅ WhatsApp notifications
+✅ Website chat
+✅ Voice receptionist
+
+9 costumer 
+8 owner
+
+Now
+
+✅ Auto-scroll
+
+✅ Typing indicator
+
+✅ Welcome card
+
+✅ Quick action buttons
+
+Then
+
+✅ Connect to Make Webhook
+
+Then
+
+✅ Conversation memory
+
+Then
+
+✅ Floating chat widget
+
+Then
+
+✅ Deploy website
+
+
+https://hook.eu1.make.com/i87g89on21bv46dy8w84a1ef6fki881i
+C:\flutter\bin\flutter.bat pub get
+C:\flutter\bin\flutter.bat clean
+C:\flutter\bin\flutter.bat run -d chrome
+C:\flutter\bin\flutter.bat run -d windows

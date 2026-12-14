@@ -75,3 +75,9 @@ Omar Gaddour
 
 License
 Private Project
+Notes:
+https://hook.eu1.make.com/i87g89on21bv46dy8w84a1ef6fki881i
+C:\flutter\bin\flutter.bat pub get
+C:\flutter\bin\flutter.bat clean
+C:\flutter\bin\flutter.bat run -d chrome
+C:\flutter\bin\flutter.bat run -d windows
